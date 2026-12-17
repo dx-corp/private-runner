@@ -3,11 +3,11 @@
   "projection": "private-runner",
   "projectionSchemaVersion": 1,
   "sourceRepository": "dx-corp/mono",
-  "sourceSha": "428ce544795d3c05185c7dbc48276b6120a8d3ab",
+  "sourceSha": "191e5521d76588f83ed72c31c6f904c09e497792",
   "destinationRepository": "dx-corp/private-runner",
-  "priorProjectedBase": "71c001b7c66d0287e34071332e607c145ea0f117",
+  "priorProjectedBase": "aab075fcb149eddef58414a8dca44f3037917c62",
   "definitionDigest": "851a6bbb3b1c4baf8c69cb244ea18da79c272bf0f9f21aaf5525836c960f2f7b",
   "toolDigest": "8ad4238721692b6dd159ce3b6bd59e8a72129dd4",
-  "contentDigest": "79352b32e6a9ccff724a30f0deac92af1eda305beee3a397bfa56ab0e1cdad3b",
+  "contentDigest": "5793182aeb47494c08693fffaea334d12243bb194b525ebf793e65235dde0adb",
   "publicationEligible": true
 }
